@@ -6,7 +6,7 @@ export const site = {
   linkedin: 'https://www.linkedin.com/in/maxkruiswegt/',
   github: 'https://github.com/maxkruiswegt',
   dtt: { en: 'https://www.d-tt.nl/en', nl: 'https://www.d-tt.nl/' },
-  updated: '2026-11-25',
+  updated: '2026-11-30',
 } as const;
 
 export const kaizenLinks = {
@@ -20,10 +20,10 @@ export const kaizenLinks = {
 
 // From Kaizen's admin panel, all time, read on `asOf`, rounded the way the copy words them.
 export const kaizenFigures = {
-  asOf: '2026-11-25',
-  signups: 10000, // "more than"
-  sessions: 115000, // "more than", work and break sessions together
-  focusHours: 45000, // "more than"
+  asOf: '2026-11-30',
+  signups: 11000, // "more than"
+  sessions: 120000, // "more than", work and break sessions together
+  focusHours: 50000, // "more than"
   rating: 4.7,
 } as const;
 
